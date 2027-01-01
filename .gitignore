@@ -1,0 +1,30 @@
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Geheimen en lokale omgevingsvariabelen
+.env
+.env.*
+!.env.example
+data/ 
+logs/
+airflow.db
+airflow-webserver.pid
+
+# Python cache en build-bestanden
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+
+# Editors en besturingssystemen
+.vscode/
+.idea/
+.DS_Store
+
+# Folder met testbestanden
+testfiles/

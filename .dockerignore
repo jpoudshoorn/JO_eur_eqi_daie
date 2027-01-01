@@ -1,0 +1,25 @@
+# Lokale virtual environment en Git-data
+.venv/
+venv/
+.git/
+.gitignore
+
+# Omgevingsbestanden (geheimen meegeven via --env-file bij docker run)
+.env
+.env.*
+
+# Python cache en testbestanden
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+
+# Editors en systeemrestanten
+.vscode/
+.idea/
+.DS_Store
+
+# Folder voor data, logs en testbestanden
+data/
+logs/
+testfiles/
